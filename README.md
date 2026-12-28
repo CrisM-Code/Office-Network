@@ -1,14 +1,14 @@
-## Office Network Design
+# Office Network Design
 
 This is my Office Network Design project 
-# Configuring the Router
+## Configuring the Router
 Here are the commands that I used to configure R1: 
 
 
 ![alt text](image.png)
 
 
-# Configuring the Switches
+## Configuring the Switches
 ![alt text](image-1.png)
 I forgot to add the Default Gateway in the command so I added the correct one to each switch using: 
 - config t
@@ -17,8 +17,8 @@ I forgot to add the Default Gateway in the command so I added the correct one to
 - copy running-config startup-config
 - exit
 
-# Configuring the Firewall
-To configure the ASA 5506-X Firewall, I entered these conmmands on R1:
+## Configuring the Firewall
+### To configure the ASA 5506-X Firewall, I entered these conmmands on R1:
 - enable
 - configure terminal
 - interface fastEthernet0/0
@@ -27,7 +27,7 @@ To configure the ASA 5506-X Firewall, I entered these conmmands on R1:
 - exit
 - ip route 192.168.1.0 255.255.255.0 10.0.0.2
 \
-Then, I entered these commands to configure the firewall:
+### Then, I entered these commands to configure the firewall:
 - enable
 - configure terminal
 - interface gigabitEthernet1/1
@@ -43,13 +43,13 @@ Then, I entered these commands to configure the firewall:
 - exit
 - route outside 0.0.0.0 0.0.0.0 10.0.0.1
 \
-I then setup the ASA access rules:
+### I then setup the ASA access rules:
 - access-list OUTSIDE_IN extended permit ip 192.168.2.0 255.255.255.0 host 192.168.1.100
 - access-list OUTSIDE_IN extended permit tcp 192.168.4.0 255.255.255.0 host 192.168.1.100 eq 80
 - access-list OUTSIDE_IN extended permit tcp 192.168.4.0 255.255.255.0 host 192.168.1.100 eq 443
 - access-group OUTSIDE_IN in interface outside
 \
-Going back to R1:
+### Going back to R1:
 - access-list 100 deny ip 192.168.3.0 0.0.0.255 192.168.2.0 0.0.0.255
 - access-list 100 deny ip 192.168.3.0 0.0.0.255 192.168.4.0 0.0.0.255
 - access-list 100 permit ip any any
