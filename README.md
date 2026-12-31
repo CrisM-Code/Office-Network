@@ -55,3 +55,8 @@ I forgot to add the Default Gateway in the command so I added the correct one to
 - access-list 100 permit ip any any
 - interface fastEthernet1/0
 - ip access-group 100 in
+
+## Last Steps
+
+I forgot to save the settings for the ASA Firewall configuration so I ran "write memory" in the terminal to save the setting if the firewall is restarted. \
+
