@@ -1,7 +1,12 @@
 # Office Network Design
 
 This is my Office Network Design project 
+
+
+<img width="1341" height="815" alt="image" src="https://github.com/user-attachments/assets/75135f02-a8da-4dc3-b255-4fb0562e305f" />
+
 ## Configuring the Router
+
 Here are the commands that I used to configure R1: 
 
 
@@ -58,5 +63,12 @@ I forgot to add the Default Gateway in the command so I added the correct one to
 
 ## Last Steps
 
-I forgot to save the settings for the ASA Firewall configuration so I ran "write memory" in the terminal to save the setting if the firewall is restarted. \
+I forgot to save the settings for the ASA Firewall configuration so I ran "write memory" in the terminal to save the setting if the firewall is restarted. 
+
+# What I've Learned
+1. How to secure networking devices using passwords and encrypting the password file no the device
+2. How to set up subnets on a network using switches
+3. How to use Cisco CLI commands using Cisco Packet Tracer
+
+This project has taught me valuable skills when setting up a secure network. I learned how to configure and secure networking devices on a network using Cisco CLI commands.
 
